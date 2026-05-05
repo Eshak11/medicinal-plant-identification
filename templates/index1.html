@@ -1,0 +1,197 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Medicinal Plant Identifier</title>
+
+<!-- Bootstrap -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<!-- Font -->
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+<style>
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: #f4fff6;
+}
+
+/* Navbar */
+.navbar {
+    background: white;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+}
+.navbar-brand {
+    font-weight: 700;
+    color: #2e7d32 !important;
+}
+.nav-link {
+    color: #333 !important;
+}
+
+/* Hero Split */
+.hero {
+    padding: 60px 0;
+}
+.hero-text h1 {
+    font-size: 48px;
+    font-weight: 700;
+    color: #1b5e20;
+}
+.hero-text p {
+    color: #666;
+    margin-top: 15px;
+}
+
+/* Upload Box */
+.upload-box {
+    background: white;
+    border-radius: 20px;
+    padding: 40px;
+    text-align: center;
+    border: 2px dashed #66bb6a;
+    transition: 0.3s;
+}
+.upload-box:hover {
+    background: #f1f8e9;
+}
+.upload-box input {
+    margin-top: 15px;
+}
+.btn-upload {
+    margin-top: 15px;
+    background: #43a047;
+    color: white;
+    border-radius: 25px;
+}
+.btn-upload:hover {
+    background: #1b5e20;
+}
+
+/* Cards */
+.section {
+    padding: 70px 0;
+}
+.card-modern {
+    border: none;
+    border-radius: 20px;
+    padding: 25px;
+    background: white;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+    transition: 0.3s;
+}
+.card-modern:hover {
+    transform: translateY(-10px);
+}
+.card-modern h5 {
+    color: #2e7d32;
+}
+
+/* Footer */
+.footer {
+    background: #1b5e20;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg">
+<div class="container">
+<a class="navbar-brand">🌿 Plant AI</a>
+
+<ul class="navbar-nav ms-auto">
+<li class="nav-item"><a class="nav-link" href="{% url 'index' %}">Home</a></li>
+<li class="nav-item"><a class="nav-link" href="{% url 'login' %}">Login</a></li>
+<li class="nav-item"><a class="nav-link" href="{% url 'register' %}">Register</a></li>
+</ul>
+</div>
+</nav>
+
+<!-- Hero Section -->
+<section class="hero">
+<div class="container">
+<div class="row align-items-center">
+
+<!-- Left -->
+<div class="col-md-6 hero-text">
+<h1>Investigation of Deep Learning Techniques Used in Medicinal Plant Identification and Classification 🌿</h1>
+<p>Upload a plant image and discover its medicinal benefits using AI-powered deep learning.</p>
+</div>
+
+</form>
+
+</div>
+</div>
+
+</div>
+</div>
+</section>
+
+<!-- Features -->
+<section class="section">
+<div class="container">
+<div class="row g-4">
+
+<div class="col-md-4">
+<div class="card-modern">
+<h5>🌱 AI Detection</h5>
+<p>Advanced CNN model detects medicinal plants accurately.</p>
+</div>
+</div>
+
+<div class="col-md-4">
+<div class="card-modern">
+<h5>💊 Health Benefits</h5>
+<p>Shows medicinal uses and traditional remedies.</p>
+</div>
+</div>
+
+<div class="col-md-4">
+<div class="card-modern">
+<h5>⚡ Fast Processing</h5>
+<p>Get instant results within seconds.</p>
+</div>
+</div>
+
+<div class="col-md-4">
+<div class="card-modern">
+<h5>📊 Accuracy</h5>
+<p>View model confidence and performance.</p>
+</div>
+</div>
+
+<div class="col-md-4">
+<div class="card-modern">
+<h5>📱 Easy to Use</h5>
+<p>Simple UI for students, farmers & researchers.</p>
+</div>
+</div>
+
+<div class="col-md-4">
+<div class="card-modern">
+<h5>🌍 Herbal Awareness</h5>
+<p>Promotes natural and eco-friendly medicine.</p>
+</div>
+</div>
+
+</div>
+</div>
+</section>
+
+<!-- Footer -->
+<div class="footer">
+<p>© 2026 Medicinal Plant AI System</p>
+</div>
+
+</body>
+</html> change this ui in new unique ui change styles and colors for medicinal plant identification looks like glassy and attractive 
